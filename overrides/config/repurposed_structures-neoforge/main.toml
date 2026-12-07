@@ -1,0 +1,2 @@
+#Allows vanilla bugs to resume spamming the logs
+disableLogspamHiding = false
