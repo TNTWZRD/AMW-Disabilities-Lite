@@ -1,0 +1,6 @@
+[
+  {"version":3},
+  {"recipe":"waystones:warp_stone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"storagedrawers:controller"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"storagedrawers:compacting_drawers_2"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
