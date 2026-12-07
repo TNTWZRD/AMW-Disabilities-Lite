@@ -1,0 +1,164 @@
+{
+  "minecraft": {
+    "version": "26.3",
+    "modLoaders": [
+      {
+        "id": "neoforge-26.3.0.118",
+        "primary": true
+      }
+    ],
+    "recommendedRam": 10240
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "Disabiliys",
+  "version": "0.1",
+  "author": "",
+  "overrides": "overrides",
+  "files": [
+    {
+      "projectID": 361276,
+      "fileID": 8987243,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 940057,
+      "fileID": 9033892,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 531761,
+      "fileID": 9035246,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 32274,
+      "fileID": 9743455,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 252848,
+      "fileID": 9064133,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 220318,
+      "fileID": 9804670,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 250832,
+      "fileID": 9118236,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 60089,
+      "fileID": 8890228,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1475746,
+      "fileID": 8978491,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 351725,
+      "fileID": 8959854,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 296616,
+      "fileID": 8912439,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 223852,
+      "fileID": 9124546,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 240630,
+      "fileID": 9452610,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 256717,
+      "fileID": 8897017,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 238551,
+      "fileID": 9027231,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 955399,
+      "fileID": 9125343,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1758595,
+      "fileID": 9549816,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1689768,
+      "fileID": 9527945,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 391382,
+      "fileID": 8971256,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 245755,
+      "fileID": 9626191,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 699872,
+      "fileID": 8920441,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1425520,
+      "fileID": 8923057,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 238222,
+      "fileID": 9789983,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 380969,
+      "fileID": 8882877,
+      "required": true,
+      "isLocked": false
+    }
+  ]
+}

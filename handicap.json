@@ -1,0 +1,9 @@
+{
+  "info": "permissionLevel: 0 \u003d everyone can use /handicap, 2 \u003d operators only. Without operator permission (cheats off, level 0) a player can only target themselves by name (no @a, @s...), but can still manage the timer and stacking. showDescriptions: false hides the handicap descriptions shown when hovering a handicap in the inventory. coloredNames: true writes handicap names in their color instead of showing a colored dot. hudPosition: where the in-game list sits (top_left, top_right, middle_right, bottom_right, bottom_left, middle_left). hudBackground: false removes the dark background behind the in-game list.",
+  "permissionLevel": 2,
+  "showDescriptions": true,
+  "coloredNames": true,
+  "hudPosition": "middle_right",
+  "hudBackground": true,
+  "hudShown": true
+}
