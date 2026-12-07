@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Disabiliys",
-  "version": "0.1",
+  "version": "",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -25,6 +25,12 @@
     {
       "projectID": 940057,
       "fileID": 9033892,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 452834,
+      "fileID": 9750921,
       "required": true,
       "isLocked": false
     },
@@ -47,6 +53,12 @@
       "isLocked": false
     },
     {
+      "projectID": 1804831,
+      "fileID": 9611489,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 220318,
       "fileID": 9804670,
       "required": true,
@@ -59,8 +71,26 @@
       "isLocked": false
     },
     {
+      "projectID": 233071,
+      "fileID": 9423838,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1377873,
+      "fileID": 9324328,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 60089,
       "fileID": 8890228,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 939422,
+      "fileID": 8949440,
       "required": true,
       "isLocked": false
     },
@@ -83,8 +113,20 @@
       "isLocked": false
     },
     {
+      "projectID": 245211,
+      "fileID": 9523588,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 223852,
       "fileID": 9124546,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 235577,
+      "fileID": 9406272,
       "required": true,
       "isLocked": false
     },
@@ -97,6 +139,12 @@
     {
       "projectID": 256717,
       "fileID": 8897017,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1786936,
+      "fileID": 9806956,
       "required": true,
       "isLocked": false
     },
@@ -139,6 +187,18 @@
     {
       "projectID": 699872,
       "fileID": 8920441,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1796597,
+      "fileID": 9592464,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 623764,
+      "fileID": 9633149,
       "required": true,
       "isLocked": false
     },

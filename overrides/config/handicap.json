@@ -3,7 +3,7 @@
   "permissionLevel": 2,
   "showDescriptions": true,
   "coloredNames": true,
-  "hudPosition": "middle_right",
+  "hudPosition": "top_left",
   "hudBackground": true,
   "hudShown": true
 }

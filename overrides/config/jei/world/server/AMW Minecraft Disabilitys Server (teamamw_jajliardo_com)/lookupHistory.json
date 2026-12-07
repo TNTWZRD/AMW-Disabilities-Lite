@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"backpacksog:leather_backpack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"biomesoplenty:origin_oak_shelf"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:compass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturescompass:naturescompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"storagedrawers:illumination_upgrade"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
