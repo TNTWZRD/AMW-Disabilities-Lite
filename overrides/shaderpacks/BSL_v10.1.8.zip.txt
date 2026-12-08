@@ -1,0 +1,4 @@
+#Mon Dec 07 19:10:48 EST 2026
+WATER_MODE=2
+shadowDistance=512.0
+shadowMapResolution=3072

@@ -1,0 +1,27 @@
+["tool leveling"]
+	#Enable tool experience and automatic activation. Can also be changed using /tconstruct tool leveling on or off.
+	enabled = true
+	#Experience required for the first level on normal tools.
+	# Default: 500
+	# Range: > 1
+	baseXp = 500
+	#XP requirement multiplier for tools in Tinkers' broad-tool tag.
+	# Default: 9
+	# Range: 1 ~ 1000
+	broadToolMultiplier = 9
+	#Multiplier applied to the XP requirement after each level.
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	levelMultiplier = 2.0
+	#Maximum level. Set to 0 or a negative value for no limit.
+	# Default: -1
+	# Range: > -1
+	maxLevel = -1
+	#Ability slots granted when Tool Leveling is applied to a tool.
+	# Default: 3
+	# Range: 0 ~ 1000
+	startingAbilitySlots = 3
+	#Additional ability slots granted for every level gained.
+	# Default: 1
+	# Range: 0 ~ 1000
+	abilitySlotsPerLevel = 1
